@@ -2,27 +2,17 @@
 %    Skills Section for Valentina Piccolo
 %------------------------------------------------
 
-
-\cvsection{
-	\ifenglish{Skills}
-	\else{Competenze}
-	\fi
-}
-
+\cvsection{\GetTranslation{sec-skills}}
 
 %------------------------------------------------
 %    Language Skills
 %------------------------------------------------
-\cvsubsection{
-    \ifenglish{Language Skills}
-    \else{Competenze Linguistiche}
-    \fi
-}
+\cvsubsection{\GetTranslation{subsec-language-skills}}
 
 \begin{itemize}
     \small
-    \item \ifenglish{Italian (native)}\else{Italiano (madrelingua)}\fi
-    \item \ifenglish{English (B1)}\else{Inglese (B1)}\fi
+    \item \GetTranslation{skill-italian}
+    \item \GetTranslation{skill-english}
 \end{itemize}
 
 \newpage
@@ -30,68 +20,60 @@
 %    Accounting and administrative skills
 %------------------------------------------------
 
-\cvsubsection{
-    \ifenglish{Accounting and Administrative Skills}
-    \else{Competenze Contabili e Amministrative}
-    \fi
-}
+\cvsubsection{\GetTranslation{subsec-accounting-skills}}
 
 \begin{cvskills}
     \cvskill
-    {\ifenglish{Accounting}\else{Attività contabili}\fi}
-    {
-        \ifenglish{Bookkeeping, invoice management, financial records, foreign invoicing}
-        \else{Registrazione fatture, gestione registri contabili, fatture estere}\fi
-    }
+    {\GetTranslation{skill-accounting}}
+    {\GetTranslation{skill-accounting-desc}}
 
     \cvskill
-    {\ifenglish{Administrative documentation management}\else{Gestione documentazione amministrativa}\fi}
-    {\ifenglish{Document archiving, form management}\else{Archiviazione documenti, gestione formulari}\fi}
+    {\GetTranslation{skill-admin-docs}}
+    {\GetTranslation{skill-admin-docs-desc}}
 
     \cvskill
-    {\ifenglish{Secretarial work}\else{Segreteria}\fi}
-    {\ifenglish{Telematic and phone interaction, correspondence sorting}\else{Interazione telematica e telefonica, smistamento corrispondenza}\fi}
+    {\GetTranslation{skill-secretarial}}
+    {\GetTranslation{skill-secretarial-desc}}
 
     \cvskill
-    {\ifenglish{Payment validation}\else{Validazione pagamenti}\fi}
-    {\ifenglish{University fee validation, payment verification}\else{Validazione e verifica pagamenti universitari}\fi}
+    {\GetTranslation{skill-payment}}
+    {\GetTranslation{skill-payment-desc}}
 
     \cvskill
-    {\ifenglish{Citizenship procedures}\else{Gestione pratiche cittadinanza}\fi}
-    {\ifenglish{Italian citizenship process, data verification}\else{Procedura cittadinanza italiana, verifica dati}\fi}
+    {\GetTranslation{skill-citizenship}}
+    {\GetTranslation{skill-citizenship-desc}}
 
     \cvskill
-    {\ifenglish{Waste form management}\else{Gestione formulari rifiuti}\fi}
-    {\ifenglish{Waste tracking, compliance forms}\else{Tracciamento rifiuti, formulari compliance}\fi}
+    {\GetTranslation{skill-waste}}
+    {\GetTranslation{skill-waste-desc}}
 
     \cvskill
-    {\ifenglish{Tender bids}\else{Bandi gare d'appalto}\fi}
-    {\ifenglish{Bid preparation, documentation}\else{Preparazione gare, documentazione}\fi}
+    {\GetTranslation{skill-tender}}
+    {\GetTranslation{skill-tender-desc}}
 
     \cvskill
-    {\ifenglish{Credit recovery}\else{Recupero crediti}\fi}
-    {\ifenglish{Debt collection, credit management}\else{Gestione crediti, recupero debiti}\fi}
-    
-
-    \cvskill
-    {\ifenglish{Communication with public entities}\else{Comunicazione con enti pubblici}\fi}
-    {\ifenglish{Correspondence, interaction with institutions}\else{Corrispondenza, interazione con istituzioni}\fi}
-
-    \cvskill
-    {\ifenglish{Archiving and digitization of documents}\else{Archivio e digitalizzazione atti}\fi}
-    {\ifenglish{Document archiving, digitalization}\else{Archiviazione documenti, digitalizzazione}\fi}
-
-    \cvskill
-    {\ifenglish{ESG}\else{ESG}\fi}
-    {\ifenglish{Environmental, Social, Governance}\else{Ambiente, Sociale, Governance}\fi}
+    {\GetTranslation{skill-credit}}
+    {\GetTranslation{skill-credit-desc}}
     
     \cvskill
-    {\ifenglish{Tender bids}\else{Gare d'appalto}\fi}
-    {\ifenglish{Bid preparation, documentation}\else{Preparazione gare, documentazione}\fi}
+    {\GetTranslation{skill-public-comms}}
+    {\GetTranslation{skill-public-comms-desc}}
+
+    \cvskill
+    {\GetTranslation{skill-archiving}}
+    {\GetTranslation{skill-archiving-desc}}
+
+    \cvskill
+    {\GetTranslation{skill-esg}}
+    {\GetTranslation{skill-esg-desc}}
     
-    \cvskill{\ifenglish
-    {Tax regulations}\else{Normativa fiscale}\fi}
-    {\ifenglish{Tax regulations}\else{Normativa fiscale}\fi}
+    \cvskill
+    {\GetTranslation{skill-tender}}
+    {\GetTranslation{skill-tender-desc}}
+    
+    \cvskill
+    {\GetTranslation{skill-tax}}
+    {\GetTranslation{skill-tax}}
 
 \end{cvskills}
 
@@ -100,40 +82,33 @@
 % Legal Skills Section
 %------------------------------------------------------------
 
-\cvsubsection{
-    \ifenglish{Legal Skills}
-    \else{Competenze Legali}
-    \fi
-}
+\cvsubsection{\GetTranslation{subsec-legal-skills}}
 
 \begin{cvskills}
     
     \cvskill
-    {\ifenglish{Legal consulting}\else{Consulenza legale}\fi}
-    {
-        \ifenglish{GDPR, contracts, compliance, privacy, anti-money laundering}
-        \else{GDPR, contratti, compliance, privacy, antiriciclaggio}\fi
-    }
+    {\GetTranslation{skill-legal-consulting}}
+    {\GetTranslation{skill-legal-consulting-desc}}
 
     \cvskill
-    {\ifenglish{Organizational Models 231}\else{Modelli Organizzativi 231}\fi}
-    {\ifenglish{Compliance with Legislative Decree 231}\else{Compliance Decreto 231}\fi}
+    {\GetTranslation{skill-org-models}}
+    {\GetTranslation{skill-org-models-desc}}
 
     \cvskill
-    {\ifenglish{Anti-money laundering regulations}\else{Normativa antiriciclaggio}\fi}
-    {\ifenglish{AML compliance}\else{Compliance antiriciclaggio}\fi}
+    {\GetTranslation{skill-aml}}
+    {\GetTranslation{skill-aml-desc}}
 
     \cvskill
     {DPO}
-    {\ifenglish{Data Protection Officer}\else{Responsabile protezione dati}\fi}
+    {\GetTranslation{skill-dpo-desc}}
     
     \cvskill
-    {\ifenglish{Regulatory compliance}\else{Compliance normativa}\fi}
-    {\ifenglish{Regulatory compliance}\else{Compliance normativa}\fi}
+    {\GetTranslation{skill-compliance}}
+    {\GetTranslation{skill-compliance}}
 
     \cvskill
-    {\ifenglish{Company board minutes}\else{Verbali organi societari}\fi}
-    {\ifenglish{Drafting minutes}\else{Redazione verbali}\fi}
+    {\GetTranslation{skill-minutes}}
+    {\GetTranslation{skill-minutes-desc}}
 
 \end{cvskills}
 
@@ -141,40 +116,32 @@
 %------------------------------------------------------------
 % Soft Skills Section
 %------------------------------------------------------------
-\cvsubsection{Soft Skills}
+\cvsubsection{\GetTranslation{subsec-soft-skills}}
 
 \begin{cvskills}
     \cvskill
-    {\ifenglish{Planning}\else{Pianificazione}\fi}
-    {\ifenglish{Planning}\else{Pianificazione, organizzazione}\fi}
+    {\GetTranslation{skill-planning}}
+    {\GetTranslation{skill-planning-desc}}
 
     \cvskill
-    {\ifenglish{Problem solving}\else{Problem solving}\fi}
-    {\ifenglish{Problem solving}\else{Soluzione di problemi, attitudine a imparare velocemente}\fi}
+    {\GetTranslation{skill-problem-solving}}
+    {\GetTranslation{skill-problem-solving-desc}}
 
     \cvskill
-    {\ifenglish{Teamwork}\else{Lavoro di squadra}\fi}
-    {\ifenglish{Teamwork}\else{Lavoro di squadra}\fi}
+    {\GetTranslation{skill-teamwork}}
+    {\GetTranslation{skill-teamwork}}
 \end{cvskills}
 
 
 %------------------------------------------------------------
 % Digital Skills Section
 %------------------------------------------------------------
-\cvsection{
-	\ifenglish{Digital Skills}
-	\else{Competenze Digitali}
-	\fi
-}
+\cvsection{\GetTranslation{sec-digital-skills}}
 
 \begin{cvskills}
     \cvskill
     {Teamsystem}
-    {
-        \ifenglish{Teamsystem software usage for invoice registration}
-        \else{Utilizzo Teamsystem per la registrazione delle fatture}
-        \fi
-    }
+    {\GetTranslation{skill-teamsystem}}
 
     \cvskill
     {Microsoft Office}

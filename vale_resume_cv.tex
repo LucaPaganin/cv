@@ -37,12 +37,9 @@
 \documentclass[11pt, a4paper]{awesome-cv} % A4 paper size by default, use 'letterpaper' for US letter
 
 \usepackage{main-preamble}
-
-\ifenglish
-\selectlanguage{english}
-\else
-\selectlanguage{italian}
-\fi
+% Load common translations and specific ones
+\usepackage{common-cv-translations}
+\usepackage{vale-cv-translations}
 
 %------------------------------------------------------------
 %	PERSONAL INFORMATION
@@ -51,8 +48,38 @@
 \input{valentina/personal_info.tex}
 
 %------------------------------------------------------------
+% Language-specific conditionals
+%------------------------------------------------------------
+% --- CHOOSE THE LANGUAGE FOR THE ENTIRE DOCUMENT ---
+\def\CVLanguage{\Italian}
+% \def\CVLanguage{\English}
+
+\newif\ifenglish
+\newif\ifitalian
+
+\ifthenelse{\equal{\CVLanguage}{\English}}{
+    \englishtrue
+    \italianfalse
+}{
+    \ifthenelse{\equal{\CVLanguage}{\Italian}}{
+        \englishfalse
+        \italiantrue
+    }{
+        \englishfalse
+        \italianfalse
+    }
+}
+
+
+\ifitalian
+    \LoadDictionaryFor{italian}{basic}
+\fi
+
+%------------------------------------------------------------
 
 \begin{document}
+
+\selectlanguage{\CVLanguage}
 
 \makecvheader % Print the header
 
