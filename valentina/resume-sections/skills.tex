@@ -2,12 +2,24 @@
 %    Skills Section for Valentina Piccolo
 %------------------------------------------------
 
-\cvsection{\GetTranslation{sec-skills}}
+\ifenglish
+  \cvsection{Skills}
+\else
+  \ifitalian
+    \cvsection{Competenze}
+  \fi
+\fi
 
 %------------------------------------------------
 %    Language Skills
 %------------------------------------------------
-\cvsubsection{\GetTranslation{subsec-language-skills}}
+\ifenglish
+  \cvsubsection{Language Skills}
+\else
+  \ifitalian
+    \cvsubsection{Competenze Linguistiche}
+  \fi
+\fi
 
 \begin{itemize}
     \small
@@ -15,12 +27,17 @@
     \item \GetTranslation{skill-english}
 \end{itemize}
 
-\newpage
 %------------------------------------------------
 %    Accounting and administrative skills
 %------------------------------------------------
 
-\cvsubsection{\GetTranslation{subsec-accounting-skills}}
+\ifenglish
+  \cvsubsection{Accounting and Administrative Skills}
+\else
+  \ifitalian
+    \cvsubsection{Competenze Contabili e Amministrative}
+  \fi
+\fi
 
 \begin{cvskills}
     \cvskill
@@ -82,7 +99,13 @@
 % Legal Skills Section
 %------------------------------------------------------------
 
-\cvsubsection{\GetTranslation{subsec-legal-skills}}
+\ifenglish
+  \cvsubsection{Legal Skills}
+\else
+  \ifitalian
+    \cvsubsection{Competenze Legali}
+  \fi
+\fi
 
 \begin{cvskills}
     
@@ -116,7 +139,13 @@
 %------------------------------------------------------------
 % Soft Skills Section
 %------------------------------------------------------------
-\cvsubsection{\GetTranslation{subsec-soft-skills}}
+\ifenglish
+  \cvsubsection{Soft Skills}
+\else
+  \ifitalian
+    \cvsubsection{Soft Skills}
+  \fi
+\fi
 
 \begin{cvskills}
     \cvskill
@@ -136,7 +165,13 @@
 %------------------------------------------------------------
 % Digital Skills Section
 %------------------------------------------------------------
-\cvsection{\GetTranslation{sec-digital-skills}}
+\ifenglish
+  \cvsection{Digital Skills}
+\else
+  \ifitalian
+    \cvsection{Competenze Digitali}
+  \fi
+\fi
 
 \begin{cvskills}
     \cvskill
